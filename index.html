@@ -11,6 +11,8 @@
   h1 { font-size: 32px; font-weight: 400; text-align: center; margin: 10px 0; }
   h2 { font-size: 22px; font-weight: 400; margin: 30px 0 10px; }
   .links { text-align: center; }
+  .photo { float: right; width: 200px; height: 200px; object-fit: cover; border-radius: 50%; margin: 0 0 12px 20px; }
+  @media (max-width: 600px) { .photo { float: none; display: block; margin: 0 auto 12px; width: 160px; height: 160px; } }
   .paper { margin-bottom: 16px; }
   .title { font-weight: 700; font-size: 15px; }
   footer { text-align: right; font-size: 12px; margin-top: 40px; }
@@ -20,6 +22,7 @@
 <body>
 
 <h1>Jennifer Jane Ries</h1>
+<img class="photo" src="photo.jpg" alt="Jennifer Jane Ries">
 
 <p>I a master's student at Columbia University, where I work on multilingual interaction and representations and mechanistic interpretability. I work with Julia Hirschberg and Kathleen McKeown.</p>
 
